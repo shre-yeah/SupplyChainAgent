@@ -1,0 +1,44 @@
+# --- Secrets: never commit (this repo is public) ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.python-version
+
+# --- Test / lint caches ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Runtime artifacts ---
+*.sqlite
+*.sqlite3
+*.db
+output/            # finalize writes ranking.json, risk_analysis.json, HTML report here
+.cache/            # live scan cache (the committed offline scan lives under src/.../data/)
+
+# --- Inherited old-system notes/data: not for the public repo ---
+docs/
+
+# --- Personal planning / learning scratch: not part of the deliverable ---
+BUILD_PLAN.md
+ai_drill.py
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp

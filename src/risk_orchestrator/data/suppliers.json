@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "note": "Company names and countries are real, used so the live internet scan returns genuine results. ALL relationship fields (compliance_status, has_qualified_alternate, open_po_value_usd) are fictional and do not describe any real commercial relationship. External risk scores are produced at scan time from public news and are illustrative only, not an authoritative rating.",
+    "status_values": ["approved", "conditional"],
+    "signals_source": "runtime scan (Tavily + LLM), or cached scan in --offline mode"
+  },
+  "suppliers": {
+    "SUP-1001": {
+      "supplier_name": "TSMC",
+      "country": "Taiwan",
+      "compliance_status": "approved",
+      "has_qualified_alternate": false,
+      "open_po_value_usd": 4200000
+    },
+    "SUP-1002": {
+      "supplier_name": "Foxconn",
+      "country": "Taiwan",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 2800000
+    },
+    "SUP-1003": {
+      "supplier_name": "Samsung Electronics",
+      "country": "South Korea",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 1500000
+    },
+    "SUP-1004": {
+      "supplier_name": "SK Hynix",
+      "country": "South Korea",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 900000
+    },
+    "SUP-1005": {
+      "supplier_name": "Infineon Technologies",
+      "country": "Germany",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 250000
+    },
+    "SUP-1006": {
+      "supplier_name": "STMicroelectronics",
+      "country": "Switzerland",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 180000
+    },
+    "SUP-1007": {
+      "supplier_name": "Murata Manufacturing",
+      "country": "Japan",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 120000
+    },
+    "SUP-1008": {
+      "supplier_name": "TDK Corporation",
+      "country": "Japan",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 95000
+    },
+    "SUP-1009": {
+      "supplier_name": "SMIC",
+      "country": "China",
+      "compliance_status": "conditional",
+      "has_qualified_alternate": false,
+      "open_po_value_usd": 200000
+    },
+    "SUP-1010": {
+      "supplier_name": "Pegatron",
+      "country": "Taiwan",
+      "compliance_status": "conditional",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 300000
+    },
+    "SUP-1011": {
+      "supplier_name": "Jabil",
+      "country": "United States",
+      "compliance_status": "approved",
+      "has_qualified_alternate": true,
+      "open_po_value_usd": 80000
+    },
+    "SUP-1012": {
+      "supplier_name": "Flex",
+      "country": "Singapore",
+      "compliance_status": "approved",
+      "has_qualified_alternate": false,
+      "open_po_value_usd": 150000
+    }
+  }
+}
