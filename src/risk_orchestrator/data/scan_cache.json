@@ -1,0 +1,46 @@
+{
+  "SUP-1001": {
+    "financial_risk": 42, "geopolitical_risk": 70, "logistics_risk": 48, "news_risk": 55,
+    "rationale": "Strong balance sheet, but concentrated in Taiwan with elevated cross-strait and tariff exposure in recent coverage."
+  },
+  "SUP-1002": {
+    "financial_risk": 95, "geopolitical_risk": 95, "logistics_risk": 92, "news_risk": 96,
+    "rationale": "Illustrative worst case: heavy recent coverage of labor disruption, margin pressure and tariff exposure across sites."
+  },
+  "SUP-1003": {
+    "financial_risk": 50, "geopolitical_risk": 50, "logistics_risk": 55, "news_risk": 58,
+    "rationale": "Mixed signals; some demand softness and regional tariff noise, nothing acute."
+  },
+  "SUP-1004": {
+    "financial_risk": 40, "geopolitical_risk": 46, "logistics_risk": 42, "news_risk": 44,
+    "rationale": "Stable memory supplier; modest cyclical and regional risk in recent news."
+  },
+  "SUP-1005": {
+    "financial_risk": 30, "geopolitical_risk": 22, "logistics_risk": 35, "news_risk": 30,
+    "rationale": "Well-capitalised, EU-based; limited geopolitical exposure."
+  },
+  "SUP-1006": {
+    "financial_risk": 28, "geopolitical_risk": 18, "logistics_risk": 30, "news_risk": 25,
+    "rationale": "Stable, diversified footprint; low risk across signals."
+  },
+  "SUP-1007": {
+    "financial_risk": 25, "geopolitical_risk": 28, "logistics_risk": 32, "news_risk": 27,
+    "rationale": "Healthy Japanese component maker; routine coverage only."
+  },
+  "SUP-1008": {
+    "financial_risk": 30, "geopolitical_risk": 28, "logistics_risk": 35, "news_risk": 30,
+    "rationale": "Stable; minor logistics and demand variability noted."
+  },
+  "SUP-1009": {
+    "financial_risk": 80, "geopolitical_risk": 98, "logistics_risk": 70, "news_risk": 92,
+    "rationale": "Named in export-control and sanctions coverage; severe geopolitical and financing risk."
+  },
+  "SUP-1010": {
+    "financial_risk": 70, "geopolitical_risk": 78, "logistics_risk": 65, "news_risk": 75,
+    "rationale": "Elevated tariff exposure and margin pressure in recent coverage; watch-level."
+  },
+  "SUP-1011": {
+    "financial_risk": 35, "geopolitical_risk": 12, "logistics_risk": 30, "news_risk": 32,
+    "rationale": "US-based contract manufacturer; low geopolitical exposure, stable financials."
+  }
+}

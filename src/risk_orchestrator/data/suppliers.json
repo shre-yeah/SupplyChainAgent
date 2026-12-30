@@ -88,6 +88,10 @@
       "compliance_status": "approved",
       "has_qualified_alternate": false,
       "open_po_value_usd": 150000
+    },
+    "SUP-1013": {
+      "supplier_name": "Delta Components (incomplete record)",
+      "country": "Unknown"
     }
   }
 }

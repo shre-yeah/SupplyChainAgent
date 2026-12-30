@@ -1,0 +1,230 @@
+[
+  {
+    "supplier_id": "SUP-1009",
+    "supplier_name": "SMIC",
+    "country": "China",
+    "compliance_status": "conditional",
+    "has_qualified_alternate": false,
+    "open_po_value_usd": 200000,
+    "compliance": 50.0,
+    "external": 84.9,
+    "composite": 77.92,
+    "band": "high",
+    "signals": {
+      "financial_risk": 80,
+      "geopolitical_risk": 98,
+      "logistics_risk": 70,
+      "news_risk": 92,
+      "rationale": "Named in export-control and sanctions coverage; severe geopolitical and financing risk."
+    }
+  },
+  {
+    "supplier_id": "SUP-1002",
+    "supplier_name": "Foxconn",
+    "country": "Taiwan",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 2800000,
+    "compliance": 0.0,
+    "external": 94.6,
+    "composite": 75.68,
+    "band": "high",
+    "signals": {
+      "financial_risk": 95,
+      "geopolitical_risk": 95,
+      "logistics_risk": 92,
+      "news_risk": 96,
+      "rationale": "Illustrative worst case: heavy recent coverage of labor disruption, margin pressure and tariff exposure across sites."
+    }
+  },
+  {
+    "supplier_id": "SUP-1010",
+    "supplier_name": "Pegatron",
+    "country": "Taiwan",
+    "compliance_status": "conditional",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 300000,
+    "compliance": 50.0,
+    "external": 72.0,
+    "composite": 67.6,
+    "band": "watch",
+    "signals": {
+      "financial_risk": 70,
+      "geopolitical_risk": 78,
+      "logistics_risk": 65,
+      "news_risk": 75,
+      "rationale": "Elevated tariff exposure and margin pressure in recent coverage; watch-level."
+    }
+  },
+  {
+    "supplier_id": "SUP-1001",
+    "supplier_name": "TSMC",
+    "country": "Taiwan",
+    "compliance_status": "approved",
+    "has_qualified_alternate": false,
+    "open_po_value_usd": 4200000,
+    "compliance": 0.0,
+    "external": 52.8,
+    "composite": 42.24,
+    "band": "watch",
+    "signals": {
+      "financial_risk": 42,
+      "geopolitical_risk": 70,
+      "logistics_risk": 48,
+      "news_risk": 55,
+      "rationale": "Strong balance sheet, but concentrated in Taiwan with elevated cross-strait and tariff exposure in recent coverage."
+    }
+  },
+  {
+    "supplier_id": "SUP-1003",
+    "supplier_name": "Samsung Electronics",
+    "country": "South Korea",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 1500000,
+    "compliance": 0.0,
+    "external": 52.6,
+    "composite": 42.08,
+    "band": "watch",
+    "signals": {
+      "financial_risk": 50,
+      "geopolitical_risk": 50,
+      "logistics_risk": 55,
+      "news_risk": 58,
+      "rationale": "Mixed signals; some demand softness and regional tariff noise, nothing acute."
+    }
+  },
+  {
+    "supplier_id": "SUP-1012",
+    "supplier_name": "Flex",
+    "country": "Singapore",
+    "compliance_status": "approved",
+    "has_qualified_alternate": false,
+    "open_po_value_usd": 150000,
+    "compliance": 0.0,
+    "external": 50.0,
+    "composite": 40.0,
+    "band": "watch",
+    "signals": {
+      "financial_risk": 50,
+      "geopolitical_risk": 50,
+      "logistics_risk": 50,
+      "news_risk": 50,
+      "rationale": "No evidence returned; scored neutral."
+    }
+  },
+  {
+    "supplier_id": "SUP-1004",
+    "supplier_name": "SK Hynix",
+    "country": "South Korea",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 900000,
+    "compliance": 0.0,
+    "external": 42.7,
+    "composite": 34.16,
+    "band": "stable",
+    "signals": {
+      "financial_risk": 40,
+      "geopolitical_risk": 46,
+      "logistics_risk": 42,
+      "news_risk": 44,
+      "rationale": "Stable memory supplier; modest cyclical and regional risk in recent news."
+    }
+  },
+  {
+    "supplier_id": "SUP-1008",
+    "supplier_name": "TDK Corporation",
+    "country": "Japan",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 95000,
+    "compliance": 0.0,
+    "external": 30.5,
+    "composite": 24.4,
+    "band": "stable",
+    "signals": {
+      "financial_risk": 30,
+      "geopolitical_risk": 28,
+      "logistics_risk": 35,
+      "news_risk": 30,
+      "rationale": "Stable; minor logistics and demand variability noted."
+    }
+  },
+  {
+    "supplier_id": "SUP-1005",
+    "supplier_name": "Infineon Technologies",
+    "country": "Germany",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 250000,
+    "compliance": 0.0,
+    "external": 29.0,
+    "composite": 23.2,
+    "band": "stable",
+    "signals": {
+      "financial_risk": 30,
+      "geopolitical_risk": 22,
+      "logistics_risk": 35,
+      "news_risk": 30,
+      "rationale": "Well-capitalised, EU-based; limited geopolitical exposure."
+    }
+  },
+  {
+    "supplier_id": "SUP-1011",
+    "supplier_name": "Jabil",
+    "country": "United States",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 80000,
+    "compliance": 0.0,
+    "external": 27.65,
+    "composite": 22.12,
+    "band": "stable",
+    "signals": {
+      "financial_risk": 35,
+      "geopolitical_risk": 12,
+      "logistics_risk": 30,
+      "news_risk": 32,
+      "rationale": "US-based contract manufacturer; low geopolitical exposure, stable financials."
+    }
+  },
+  {
+    "supplier_id": "SUP-1007",
+    "supplier_name": "Murata Manufacturing",
+    "country": "Japan",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 120000,
+    "compliance": 0.0,
+    "external": 27.55,
+    "composite": 22.04,
+    "band": "stable",
+    "signals": {
+      "financial_risk": 25,
+      "geopolitical_risk": 28,
+      "logistics_risk": 32,
+      "news_risk": 27,
+      "rationale": "Healthy Japanese component maker; routine coverage only."
+    }
+  },
+  {
+    "supplier_id": "SUP-1006",
+    "supplier_name": "STMicroelectronics",
+    "country": "Switzerland",
+    "compliance_status": "approved",
+    "has_qualified_alternate": true,
+    "open_po_value_usd": 180000,
+    "compliance": 0.0,
+    "external": 25.3,
+    "composite": 20.24,
+    "band": "stable",
+    "signals": {
+      "financial_risk": 28,
+      "geopolitical_risk": 18,
+      "logistics_risk": 30,
+      "news_risk": 25,
+      "rationale": "Stable, diversified footprint; low risk across signals."
+    }
+  }
+]

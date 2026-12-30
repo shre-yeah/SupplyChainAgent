@@ -60,3 +60,10 @@ class RiskState(TypedDict):
     unresolved_supplier_refs: Annotated[list[str], operator.add]
     excluded_suppliers: Annotated[list[dict], operator.add]
     events: Annotated[list[dict], operator.add]
+
+    # Run configuration — set once in initial_state, read by the stages.
+    # They are channels (not extra input keys) so LangGraph keeps them in state.
+    offline: bool
+    cache_path: str | None
+    suppliers_path: str | None
+    output_dir: str | None

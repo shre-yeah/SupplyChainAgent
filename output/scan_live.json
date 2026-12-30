@@ -1,0 +1,86 @@
+{
+  "SUP-1001": {
+    "financial_risk": 60,
+    "geopolitical_risk": 80,
+    "logistics_risk": 70,
+    "news_risk": 75,
+    "rationale": "TSMC is facing significant geopolitical risks due to U.S. export controls affecting its operations in China, which could impact its financial stability and logistics."
+  },
+  "SUP-1002": {
+    "financial_risk": 55,
+    "geopolitical_risk": 70,
+    "logistics_risk": 65,
+    "news_risk": 60,
+    "rationale": "Foxconn is under scrutiny for compliance issues related to chip theft and has faced pressure from Taiwanese authorities regarding its investments in China, indicating moderate financial and geopolitical risks."
+  },
+  "SUP-1003": {
+    "financial_risk": 65,
+    "geopolitical_risk": 75,
+    "logistics_risk": 60,
+    "news_risk": 70,
+    "rationale": "Samsung is affected by U.S. export controls and tariffs, which have raised operational costs and created uncertainty in its supply chain, leading to increased financial and geopolitical risks."
+  },
+  "SUP-1004": {
+    "financial_risk": 70,
+    "geopolitical_risk": 75,
+    "logistics_risk": 65,
+    "news_risk": 70,
+    "rationale": "SK Hynix is facing significant financial losses due to U.S. export controls and tariff threats, which complicate its operations and increase geopolitical risks."
+  },
+  "SUP-1005": {
+    "financial_risk": 50,
+    "geopolitical_risk": 60,
+    "logistics_risk": 55,
+    "news_risk": 65,
+    "rationale": "Infineon is navigating complex regulatory environments and compliance issues, which pose moderate risks to its financial and operational stability."
+  },
+  "SUP-1006": {
+    "financial_risk": 55,
+    "geopolitical_risk": 65,
+    "logistics_risk": 60,
+    "news_risk": 50,
+    "rationale": "STMicroelectronics faces potential supply chain disruptions due to tariffs and geopolitical tensions, but current reports indicate a stable financial position."
+  },
+  "SUP-1007": {
+    "financial_risk": 60,
+    "geopolitical_risk": 70,
+    "logistics_risk": 65,
+    "news_risk": 60,
+    "rationale": "Murata is expanding its production capacity but faces risks from geopolitical tensions and supply chain challenges related to rare earth materials."
+  },
+  "SUP-1008": {
+    "financial_risk": 65,
+    "geopolitical_risk": 75,
+    "logistics_risk": 70,
+    "news_risk": 65,
+    "rationale": "TDK is significantly impacted by Chinese export restrictions on rare earths, which heightens its geopolitical and logistics risks."
+  },
+  "SUP-1009": {
+    "financial_risk": 80,
+    "geopolitical_risk": 90,
+    "logistics_risk": 75,
+    "news_risk": 85,
+    "rationale": "SMIC is heavily affected by U.S. sanctions and export controls, leading to severe financial and operational risks."
+  },
+  "SUP-1010": {
+    "financial_risk": 60,
+    "geopolitical_risk": 70,
+    "logistics_risk": 65,
+    "news_risk": 60,
+    "rationale": "Pegatron faces compliance risks due to U.S. export controls, which could impact its logistics and financial stability."
+  },
+  "SUP-1011": {
+    "financial_risk": 70,
+    "geopolitical_risk": 75,
+    "logistics_risk": 65,
+    "news_risk": 70,
+    "rationale": "Jabil is exposed to significant risks from tariffs and international operations, which could affect its financial performance."
+  },
+  "SUP-1012": {
+    "financial_risk": 55,
+    "geopolitical_risk": 65,
+    "logistics_risk": 60,
+    "news_risk": 50,
+    "rationale": "Flex is navigating challenges from tariffs and geopolitical tensions, but current reports suggest a stable operational environment."
+  }
+}

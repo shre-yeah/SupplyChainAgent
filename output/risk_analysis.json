@@ -1,0 +1,132 @@
+{
+  "run_id": "ui-c572144e",
+  "excluded_suppliers": [
+    {
+      "supplier_id": "SUP-1013",
+      "supplier_name": "Delta Components (incomplete record)",
+      "reason": "missing required fields: compliance_status, has_qualified_alternate, open_po_value_usd"
+    }
+  ],
+  "deep_dive": {
+    "SUP-1009": {
+      "supplier_name": "SMIC",
+      "top_drivers": [
+        {
+          "signal": "geopolitical_risk",
+          "score": 98
+        },
+        {
+          "signal": "news_risk",
+          "score": 92
+        },
+        {
+          "signal": "financial_risk",
+          "score": 80
+        }
+      ],
+      "has_qualified_alternate": false,
+      "exposure_note": "No qualified alternate on file — single-source exposure.",
+      "rationale": "Named in export-control and sanctions coverage; severe geopolitical and financing risk."
+    },
+    "SUP-1002": {
+      "supplier_name": "Foxconn",
+      "top_drivers": [
+        {
+          "signal": "news_risk",
+          "score": 96
+        },
+        {
+          "signal": "financial_risk",
+          "score": 95
+        },
+        {
+          "signal": "geopolitical_risk",
+          "score": 95
+        }
+      ],
+      "has_qualified_alternate": true,
+      "exposure_note": "Qualified alternate available to switch to.",
+      "rationale": "Illustrative worst case: heavy recent coverage of labor disruption, margin pressure and tariff exposure across sites."
+    }
+  },
+  "action_plans": [
+    {
+      "plan_id": "PLAN-001",
+      "supplier_id": "SUP-1009",
+      "supplier_name": "SMIC",
+      "band": "high",
+      "composite": 77.92,
+      "recommended_action": "Initiate mitigation / re-sourcing pending approval (no qualified alternate — qualify one before switching).",
+      "tier": "needs_approval",
+      "tier_reason": "compliance status is 'conditional', not approved",
+      "estimated_cost_usd": 30000.0,
+      "open_po_value_usd": 200000,
+      "executed": false
+    },
+    {
+      "plan_id": "PLAN-002",
+      "supplier_id": "SUP-1002",
+      "supplier_name": "Foxconn",
+      "band": "high",
+      "composite": 75.68,
+      "recommended_action": "Initiate mitigation / re-sourcing pending approval (alternate available).",
+      "tier": "needs_approval",
+      "tier_reason": "estimated cost $420,000 in the approval band ($50,000-$500,000)",
+      "estimated_cost_usd": 420000.0,
+      "open_po_value_usd": 2800000,
+      "executed": true
+    },
+    {
+      "plan_id": "PLAN-003",
+      "supplier_id": "SUP-1010",
+      "supplier_name": "Pegatron",
+      "band": "watch",
+      "composite": 67.6,
+      "recommended_action": "Initiate mitigation / re-sourcing pending approval (alternate available).",
+      "tier": "needs_approval",
+      "tier_reason": "compliance status is 'conditional', not approved",
+      "estimated_cost_usd": 45000.0,
+      "open_po_value_usd": 300000,
+      "executed": false
+    },
+    {
+      "plan_id": "PLAN-004",
+      "supplier_id": "SUP-1001",
+      "supplier_name": "TSMC",
+      "band": "watch",
+      "composite": 42.24,
+      "recommended_action": "Escalate to the procurement risk committee; do not act autonomously.",
+      "tier": "escalate",
+      "tier_reason": "estimated cost $630,000 exceeds escalation limit $500,000",
+      "estimated_cost_usd": 630000.0,
+      "open_po_value_usd": 4200000,
+      "executed": false
+    },
+    {
+      "plan_id": "PLAN-005",
+      "supplier_id": "SUP-1003",
+      "supplier_name": "Samsung Electronics",
+      "band": "watch",
+      "composite": 42.08,
+      "recommended_action": "Initiate mitigation / re-sourcing pending approval (alternate available).",
+      "tier": "needs_approval",
+      "tier_reason": "estimated cost $225,000 in the approval band ($50,000-$500,000)",
+      "estimated_cost_usd": 225000.0,
+      "open_po_value_usd": 1500000,
+      "executed": false
+    },
+    {
+      "plan_id": "PLAN-006",
+      "supplier_id": "SUP-1012",
+      "supplier_name": "Flex",
+      "band": "watch",
+      "composite": 40.0,
+      "recommended_action": "Initiate mitigation / re-sourcing pending approval (no qualified alternate — qualify one before switching).",
+      "tier": "needs_approval",
+      "tier_reason": "no qualified alternate supplier to switch to",
+      "estimated_cost_usd": 22500.0,
+      "open_po_value_usd": 150000,
+      "executed": false
+    }
+  ]
+}

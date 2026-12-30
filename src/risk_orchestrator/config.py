@@ -12,10 +12,13 @@ Both are 0-100, higher = riskier.
 
 # --- Composite risk weights (must sum to 1.0) --------------------------------
 # External dominates: compliance status is a coarse binary flag, whereas the
-# external blend is the graded signal that actually separates suppliers.
+# external blend is the graded signal that actually separates suppliers. The
+# 0.20 weight is deliberate — it keeps external able to drive a supplier into
+# the high band on its own, so "high risk" isn't reachable only via a compliance
+# flag (an approved supplier with severe signals must still be able to top out).
 COMPOSITE_WEIGHTS = {
-    "compliance": 0.30,
-    "external": 0.70,
+    "compliance": 0.20,
+    "external": 0.80,
 }
 
 # --- External-signal blend (must sum to 1.0) ---------------------------------
