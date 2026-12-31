@@ -1,0 +1,109 @@
+{
+  "ranking": [
+    {
+      "supplier_id": "SUP-1009",
+      "composite": 77.92,
+      "band": "high"
+    },
+    {
+      "supplier_id": "SUP-1002",
+      "composite": 75.68,
+      "band": "high"
+    },
+    {
+      "supplier_id": "SUP-1010",
+      "composite": 67.6,
+      "band": "watch"
+    },
+    {
+      "supplier_id": "SUP-1001",
+      "composite": 42.24,
+      "band": "watch"
+    },
+    {
+      "supplier_id": "SUP-1003",
+      "composite": 42.08,
+      "band": "watch"
+    },
+    {
+      "supplier_id": "SUP-1012",
+      "composite": 40.0,
+      "band": "watch"
+    },
+    {
+      "supplier_id": "SUP-1004",
+      "composite": 34.16,
+      "band": "stable"
+    },
+    {
+      "supplier_id": "SUP-1008",
+      "composite": 24.4,
+      "band": "stable"
+    },
+    {
+      "supplier_id": "SUP-1005",
+      "composite": 23.2,
+      "band": "stable"
+    },
+    {
+      "supplier_id": "SUP-1011",
+      "composite": 22.12,
+      "band": "stable"
+    },
+    {
+      "supplier_id": "SUP-1007",
+      "composite": 22.04,
+      "band": "stable"
+    },
+    {
+      "supplier_id": "SUP-1006",
+      "composite": 20.24,
+      "band": "stable"
+    }
+  ],
+  "plans": [
+    {
+      "plan_id": "PLAN-001",
+      "supplier_id": "SUP-1009",
+      "tier": "needs_approval",
+      "tier_reason": "compliance status is 'conditional', not approved"
+    },
+    {
+      "plan_id": "PLAN-002",
+      "supplier_id": "SUP-1002",
+      "tier": "needs_approval",
+      "tier_reason": "estimated cost $420,000 in the approval band ($50,000-$500,000)"
+    },
+    {
+      "plan_id": "PLAN-003",
+      "supplier_id": "SUP-1010",
+      "tier": "needs_approval",
+      "tier_reason": "compliance status is 'conditional', not approved"
+    },
+    {
+      "plan_id": "PLAN-004",
+      "supplier_id": "SUP-1001",
+      "tier": "escalate",
+      "tier_reason": "estimated cost $630,000 exceeds escalation limit $500,000"
+    },
+    {
+      "plan_id": "PLAN-005",
+      "supplier_id": "SUP-1003",
+      "tier": "needs_approval",
+      "tier_reason": "estimated cost $225,000 in the approval band ($50,000-$500,000)"
+    },
+    {
+      "plan_id": "PLAN-006",
+      "supplier_id": "SUP-1012",
+      "tier": "needs_approval",
+      "tier_reason": "no qualified alternate supplier to switch to"
+    }
+  ],
+  "excluded": [
+    "SUP-1013"
+  ],
+  "deep_dive": [
+    "SUP-1002",
+    "SUP-1009"
+  ]
+}
